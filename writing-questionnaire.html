@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Writing Skills Questionnaire</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #f5f5f3;
+    color: #1a1a18;
+    font-size: 16px;
+    line-height: 1.6;
+    padding-bottom: 3rem;
+  }
+  .top-bar { background: #534AB7; color: #fff; padding: 1.25rem; }
+  .top-bar h1 { font-size: 19px; font-weight: 600; margin-bottom: 4px; }
+  .top-bar p { font-size: 13px; opacity: 0.85; line-height: 1.5; }
+  .container { max-width: 640px; margin: 0 auto; padding: 0 1rem; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 1.25rem;
+    margin: 1.25rem 0 1rem; font-size: 15px; color: #444;
+    line-height: 1.65; border: 1px solid #e5e3dc;
+  }
+  .meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 1rem; }
+  .meta-field { background: #fff; border: 1px solid #e5e3dc; border-radius: 10px; padding: 12px 14px; }
+  .meta-field label { display: block; font-size: 12px; color: #888; margin-bottom: 4px; font-weight: 600; }
+  .meta-field input { width: 100%; border: none; outline: none; font-size: 15px; color: #1a1a18; background: transparent; font-family: inherit; }
+  .scale-key { font-size: 13px; color: #666; margin-bottom: 1rem; background: #fff; border: 1px solid #e5e3dc; border-radius: 10px; padding: 10px 14px; line-height: 1.7; }
+  .scale-key strong { color: #1a1a18; }
+  .section { background: #fff; border-radius: 12px; border: 1px solid #e5e3dc; margin-bottom: 1rem; overflow: hidden; }
+  .section-title { padding: 10px 16px; font-size: 13px; font-weight: 700; }
+  .s1 .section-title { background: #EEEDFE; color: #3C3489; }
+  .s2 .section-title { background: #E1F5EE; color: #085041; }
+  .s3 .section-title { background: #E6F1FB; color: #0C447C; }
+  .s4 .section-title { background: #FAEEDA; color: #633806; }
+  .s5 .section-title { background: #FAECE7; color: #712B13; }
+  .s6 .section-title { background: #EAF3DE; color: #27500A; }
+  .s7 .section-title { background: #FBEAF0; color: #72243E; }
+  .s8 .section-title { background: #f0ede6; color: #555; }
+  .question-block { padding: 14px 16px; border-top: 1px solid #f0ede6; }
+  .q-text { font-size: 15px; color: #1a1a18; margin-bottom: 10px; line-height: 1.55; }
+  .tap-options { display: flex; gap: 7px; flex-wrap: wrap; }
+  .tap-options input[type=radio] { display: none; }
+  .tap-options label {
+    display: flex; flex-direction: column; align-items: center;
+    background: #f5f5f3; border: 1.5px solid #ddd; border-radius: 10px;
+    padding: 8px 10px; min-width: 54px; cursor: pointer; font-size: 12px;
+    color: #666; text-align: center; line-height: 1.3;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .tap-options label .num { font-size: 18px; font-weight: 700; color: #1a1a18; display: block; margin-bottom: 2px; }
+  .tap-options input[type=radio]:checked + label { background: #534AB7; border-color: #534AB7; color: #fff; }
+  .tap-options input[type=radio]:checked + label .num { color: #fff; }
+  .open-q textarea {
+    width: 100%; border: 1.5px solid #ddd; border-radius: 10px;
+    padding: 10px 12px; font-size: 15px; font-family: inherit;
+    color: #1a1a18; background: #f9f9f7; resize: vertical;
+    min-height: 72px; outline: none; margin-top: 4px;
+  }
+  .open-q textarea:focus { border-color: #534AB7; background: #fff; }
+  .submit-btn {
+    display: block; width: 100%; background: #534AB7; color: #fff;
+    font-size: 17px; font-weight: 600; padding: 16px; border: none;
+    border-radius: 12px; cursor: pointer; margin-top: 1.5rem;
+    font-family: inherit;
+  }
+  .submit-btn:active { background: #3C3489; }
+  .footer-note { text-align: center; font-size: 12px; color: #aaa; margin-top: 1rem; line-height: 1.5; }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <h1>Writing Skills Questionnaire</h1>
+  <p>Smart &amp; Special Teaching &nbsp;·&nbsp; Toni Stirtz, M.Ed., LDT, CALT</p>
+</div>
+
+<div class="container">
+  <div class="intro">
+    Thank you for taking a few minutes to fill this out! Your answers help me understand your child's writing strengths and challenges so I can support them better. There are no right or wrong answers — just share what you observe at home. It should take about 5–8 minutes.
+  </div>
+
+  <form action="https://formspree.io/f/xgopkpap" method="POST">
+
+    <div class="meta-grid">
+      <div class="meta-field">
+        <label for="child-name">Child's name</label>
+        <input type="text" id="child-name" name="Child name" required />
+      </div>
+      <div class="meta-field">
+        <label for="grade">Grade / age</label>
+        <input type="text" id="grade" name="Grade or age" />
+      </div>
+      <div class="meta-field">
+        <label for="parent-name">Your name</label>
+        <input type="text" id="parent-name" name="Parent name" required />
+      </div>
+      <div class="meta-field">
+        <label for="parent-email">Your email</label>
+        <input type="email" id="parent-email" name="Parent email" />
+      </div>
+    </div>
+
+    <div class="scale-key">
+      Tap a number for each question:<br>
+      <strong>1 = Never &nbsp; 2 = Rarely &nbsp; 3 = Sometimes &nbsp; 4 = Often &nbsp; 5 = Always</strong>
+    </div>
+
+    <!-- SECTION 1 -->
+    <div class="section s1">
+      <div class="section-title">Handwriting &amp; physical writing</div>
+      <div class="question-block">
+        <div class="q-text">My child holds a pencil or pen comfortably without complaining of hand pain or fatigue.</div>
+        <div class="tap-options">
+          <input type="radio" name="q1a" id="q1a1" value="1-Never"><label for="q1a1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q1a" id="q1a2" value="2-Rarely"><label for="q1a2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q1a" id="q1a3" value="3-Sometimes"><label for="q1a3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q1a" id="q1a4" value="4-Often"><label for="q1a4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q1a" id="q1a5" value="5-Always"><label for="q1a5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child's handwriting is legible enough for others to read without difficulty.</div>
+        <div class="tap-options">
+          <input type="radio" name="q1b" id="q1b1" value="1-Never"><label for="q1b1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q1b" id="q1b2" value="2-Rarely"><label for="q1b2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q1b" id="q1b3" value="3-Sometimes"><label for="q1b3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q1b" id="q1b4" value="4-Often"><label for="q1b4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q1b" id="q1b5" value="5-Always"><label for="q1b5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child writes at a pace that lets them keep up with schoolwork without rushing.</div>
+        <div class="tap-options">
+          <input type="radio" name="q1c" id="q1c1" value="1-Never"><label for="q1c1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q1c" id="q1c2" value="2-Rarely"><label for="q1c2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q1c" id="q1c3" value="3-Sometimes"><label for="q1c3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q1c" id="q1c4" value="4-Often"><label for="q1c4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q1c" id="q1c5" value="5-Always"><label for="q1c5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2 -->
+    <div class="section s2">
+      <div class="section-title">Spelling</div>
+      <div class="question-block">
+        <div class="q-text">My child can spell common everyday words correctly without looking them up.</div>
+        <div class="tap-options">
+          <input type="radio" name="q2a" id="q2a1" value="1-Never"><label for="q2a1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q2a" id="q2a2" value="2-Rarely"><label for="q2a2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q2a" id="q2a3" value="3-Sometimes"><label for="q2a3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q2a" id="q2a4" value="4-Often"><label for="q2a4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q2a" id="q2a5" value="5-Always"><label for="q2a5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child stops frequently while writing because they are unsure how to spell words.</div>
+        <div class="tap-options">
+          <input type="radio" name="q2b" id="q2b1" value="1-Never"><label for="q2b1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q2b" id="q2b2" value="2-Rarely"><label for="q2b2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q2b" id="q2b3" value="3-Sometimes"><label for="q2b3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q2b" id="q2b4" value="4-Often"><label for="q2b4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q2b" id="q2b5" value="5-Always"><label for="q2b5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child avoids using certain words in writing because they don't know how to spell them.</div>
+        <div class="tap-options">
+          <input type="radio" name="q2c" id="q2c1" value="1-Never"><label for="q2c1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q2c" id="q2c2" value="2-Rarely"><label for="q2c2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q2c" id="q2c3" value="3-Sometimes"><label for="q2c3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q2c" id="q2c4" value="4-Often"><label for="q2c4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q2c" id="q2c5" value="5-Always"><label for="q2c5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 3 -->
+    <div class="section s3">
+      <div class="section-title">Sentences &amp; grammar</div>
+      <div class="question-block">
+        <div class="q-text">My child writes in complete sentences, not just words or phrases.</div>
+        <div class="tap-options">
+          <input type="radio" name="q3a" id="q3a1" value="1-Never"><label for="q3a1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q3a" id="q3a2" value="2-Rarely"><label for="q3a2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q3a" id="q3a3" value="3-Sometimes"><label for="q3a3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q3a" id="q3a4" value="4-Often"><label for="q3a4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q3a" id="q3a5" value="5-Always"><label for="q3a5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child uses punctuation (periods, question marks, capital letters) correctly.</div>
+        <div class="tap-options">
+          <input type="radio" name="q3b" id="q3b1" value="1-Never"><label for="q3b1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q3b" id="q3b2" value="2-Rarely"><label for="q3b2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q3b" id="q3b3" value="3-Sometimes"><label for="q3b3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q3b" id="q3b4" value="4-Often"><label for="q3b4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q3b" id="q3b5" value="5-Always"><label for="q3b5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child's sentences vary — they don't all start or sound the same way.</div>
+        <div class="tap-options">
+          <input type="radio" name="q3c" id="q3c1" value="1-Never"><label for="q3c1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q3c" id="q3c2" value="2-Rarely"><label for="q3c2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q3c" id="q3c3" value="3-Sometimes"><label for="q3c3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q3c" id="q3c4" value="4-Often"><label for="q3c4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q3c" id="q3c5" value="5-Always"><label for="q3c5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 4 -->
+    <div class="section s4">
+      <div class="section-title">Organization &amp; paragraphs</div>
+      <div class="question-block">
+        <div class="q-text">When my child writes more than a sentence or two, their ideas are in a logical order.</div>
+        <div class="tap-options">
+          <input type="radio" name="q4a" id="q4a1" value="1-Never"><label for="q4a1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q4a" id="q4a2" value="2-Rarely"><label for="q4a2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q4a" id="q4a3" value="3-Sometimes"><label for="q4a3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q4a" id="q4a4" value="4-Often"><label for="q4a4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q4a" id="q4a5" value="5-Always"><label for="q4a5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child's writing has a clear beginning, middle, and end.</div>
+        <div class="tap-options">
+          <input type="radio" name="q4b" id="q4b1" value="1-Never"><label for="q4b1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q4b" id="q4b2" value="2-Rarely"><label for="q4b2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q4b" id="q4b3" value="3-Sometimes"><label for="q4b3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q4b" id="q4b4" value="4-Often"><label for="q4b4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q4b" id="q4b5" value="5-Always"><label for="q4b5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child uses connecting words like "first," "next," "however," or "because" to link ideas.</div>
+        <div class="tap-options">
+          <input type="radio" name="q4c" id="q4c1" value="1-Never"><label for="q4c1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q4c" id="q4c2" value="2-Rarely"><label for="q4c2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q4c" id="q4c3" value="3-Sometimes"><label for="q4c3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q4c" id="q4c4" value="4-Often"><label for="q4c4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q4c" id="q4c5" value="5-Always"><label for="q4c5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child stays on topic in their writing without going off on unrelated tangents.</div>
+        <div class="tap-options">
+          <input type="radio" name="q4d" id="q4d1" value="1-Never"><label for="q4d1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q4d" id="q4d2" value="2-Rarely"><label for="q4d2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q4d" id="q4d3" value="3-Sometimes"><label for="q4d3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q4d" id="q4d4" value="4-Often"><label for="q4d4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q4d" id="q4d5" value="5-Always"><label for="q4d5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 5 -->
+    <div class="section s5">
+      <div class="section-title">Ideas &amp; vocabulary</div>
+      <div class="question-block">
+        <div class="q-text">My child can come up with ideas to write about without a lot of prompting or help.</div>
+        <div class="tap-options">
+          <input type="radio" name="q5a" id="q5a1" value="1-Never"><label for="q5a1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q5a" id="q5a2" value="2-Rarely"><label for="q5a2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q5a" id="q5a3" value="3-Sometimes"><label for="q5a3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q5a" id="q5a4" value="4-Often"><label for="q5a4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q5a" id="q5a5" value="5-Always"><label for="q5a5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child uses descriptive or specific word choices rather than only simple, basic words.</div>
+        <div class="tap-options">
+          <input type="radio" name="q5b" id="q5b1" value="1-Never"><label for="q5b1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q5b" id="q5b2" value="2-Rarely"><label for="q5b2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q5b" id="q5b3" value="3-Sometimes"><label for="q5b3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q5b" id="q5b4" value="4-Often"><label for="q5b4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q5b" id="q5b5" value="5-Always"><label for="q5b5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child's written vocabulary is close to how they speak — they write like they talk.</div>
+        <div class="tap-options">
+          <input type="radio" name="q5c" id="q5c1" value="1-Never"><label for="q5c1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q5c" id="q5c2" value="2-Rarely"><label for="q5c2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q5c" id="q5c3" value="3-Sometimes"><label for="q5c3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q5c" id="q5c4" value="4-Often"><label for="q5c4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q5c" id="q5c5" value="5-Always"><label for="q5c5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 6 -->
+    <div class="section s6">
+      <div class="section-title">Planning, revising &amp; editing</div>
+      <div class="question-block">
+        <div class="q-text">My child plans or organizes their thoughts before starting to write (lists, talking it out, etc.).</div>
+        <div class="tap-options">
+          <input type="radio" name="q6a" id="q6a1" value="1-Never"><label for="q6a1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q6a" id="q6a2" value="2-Rarely"><label for="q6a2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q6a" id="q6a3" value="3-Sometimes"><label for="q6a3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q6a" id="q6a4" value="4-Often"><label for="q6a4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q6a" id="q6a5" value="5-Always"><label for="q6a5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child re-reads their own writing and makes changes to improve it.</div>
+        <div class="tap-options">
+          <input type="radio" name="q6b" id="q6b1" value="1-Never"><label for="q6b1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q6b" id="q6b2" value="2-Rarely"><label for="q6b2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q6b" id="q6b3" value="3-Sometimes"><label for="q6b3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q6b" id="q6b4" value="4-Often"><label for="q6b4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q6b" id="q6b5" value="5-Always"><label for="q6b5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child can catch and correct their own spelling or grammar errors when proofreading.</div>
+        <div class="tap-options">
+          <input type="radio" name="q6c" id="q6c1" value="1-Never"><label for="q6c1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q6c" id="q6c2" value="2-Rarely"><label for="q6c2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q6c" id="q6c3" value="3-Sometimes"><label for="q6c3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q6c" id="q6c4" value="4-Often"><label for="q6c4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q6c" id="q6c5" value="5-Always"><label for="q6c5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 7 -->
+    <div class="section s7">
+      <div class="section-title">Attitude &amp; motivation</div>
+      <div class="question-block">
+        <div class="q-text">My child approaches writing assignments willingly rather than avoiding or refusing them.</div>
+        <div class="tap-options">
+          <input type="radio" name="q7a" id="q7a1" value="1-Never"><label for="q7a1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q7a" id="q7a2" value="2-Rarely"><label for="q7a2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q7a" id="q7a3" value="3-Sometimes"><label for="q7a3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q7a" id="q7a4" value="4-Often"><label for="q7a4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q7a" id="q7a5" value="5-Always"><label for="q7a5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child can stay focused long enough to finish a writing task without frequent breaks.</div>
+        <div class="tap-options">
+          <input type="radio" name="q7b" id="q7b1" value="1-Never"><label for="q7b1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q7b" id="q7b2" value="2-Rarely"><label for="q7b2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q7b" id="q7b3" value="3-Sometimes"><label for="q7b3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q7b" id="q7b4" value="4-Often"><label for="q7b4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q7b" id="q7b5" value="5-Always"><label for="q7b5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+      <div class="question-block">
+        <div class="q-text">My child says things like "I hate writing" or "I can't do this" when it comes to writing tasks.</div>
+        <div class="tap-options">
+          <input type="radio" name="q7c" id="q7c1" value="1-Never"><label for="q7c1"><span class="num">1</span>Never</label>
+          <input type="radio" name="q7c" id="q7c2" value="2-Rarely"><label for="q7c2"><span class="num">2</span>Rarely</label>
+          <input type="radio" name="q7c" id="q7c3" value="3-Sometimes"><label for="q7c3"><span class="num">3</span>Sometimes</label>
+          <input type="radio" name="q7c" id="q7c4" value="4-Often"><label for="q7c4"><span class="num">4</span>Often</label>
+          <input type="radio" name="q7c" id="q7c5" value="5-Always"><label for="q7c5"><span class="num">5</span>Always</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 8 -->
+    <div class="section s8">
+      <div class="section-title">A few more questions</div>
+      <div class="question-block open-q">
+        <div class="q-text">What does your child write at home, if anything? (stories, notes, texts, journals, etc.)</div>
+        <textarea name="Home writing habits" placeholder="Your answer..."></textarea>
+      </div>
+      <div class="question-block open-q">
+        <div class="q-text">What is your child's biggest struggle when it comes to writing?</div>
+        <textarea name="Biggest writing struggle" placeholder="Your answer..."></textarea>
+      </div>
+      <div class="question-block open-q">
+        <div class="q-text">What does your child do well in writing, even if just occasionally?</div>
+        <textarea name="Writing strengths" placeholder="Your answer..."></textarea>
+      </div>
+      <div class="question-block open-q">
+        <div class="q-text">Is there anything else about your child's writing you would like me to know?</div>
+        <textarea name="Additional notes" placeholder="Your answer..."></textarea>
+      </div>
+    </div>
+
+    <button type="submit" class="submit-btn">Submit my answers</button>
+
+  </form>
+
+  <p class="footer-note">Your responses go directly to Toni Stirtz, M.Ed., LDT, CALT<br>Smart &amp; Special Teaching</p>
+
+</div>
+</body>
+</html>
